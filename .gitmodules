@@ -1,7 +1,6 @@
 [submodule "2022/advent-of-code-2022"]
 	path = 2022/advent-of-code-2022
 	url = git@github.com:viddem/advent-of-code-2022
-
 [submodule "2023/advent-of-code-2023"]
 	path = 2023/advent-of-code-2023
 	url = git@github.com:viddem/advent-of-code-2023
@@ -11,3 +10,6 @@
 [submodule "2025/advent-of-code-2025"]
 	path = 2025/advent-of-code-2025
 	url = git@github.com:viddem/advent-of-code-2025
+[submodule "2026/advent-of-code-2026"]
+	path = 2026/advent-of-code-2026
+	url = git@github.com:viddem/advent-of-code-2026
